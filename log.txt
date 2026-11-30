@@ -1,33 +1,18 @@
 === Crate Claimer Log ===
-Started: 2026-11-30 01:59:40
+Started: 2026-11-30 11:48:56
 ========================================
 
-[2026-11-30 01:59:40] Starting the crate claimer script...
-[2026-11-30 01:59:40] Injecting session cookie for authentication...
-[2026-11-30 01:59:40] Navigating to https://www.fentry.org/dashboard/lootboxes...
-[2026-11-30 01:59:40] Waiting for page to fully render (networkidle)...
-[2026-11-30 02:00:10] TIMEOUT: Could not find the crate button in time. The page layout may have changed.
-[2026-11-30 02:00:10] Detail: Page.wait_for_load_state: Timeout 30000ms exceeded.
-=========================== logs ===========================
-  "load" event fired
-============================================================
-[2026-11-30 02:00:10] DEBUG — 14 buttons found on page:
-[2026-11-30 02:00:10]   [0] '' enabled=True
-[2026-11-30 02:00:10]   [1] 'brittojo7n' enabled=True
-[2026-11-30 02:00:10]   [2] '' enabled=True
-[2026-11-30 02:00:10]   [3] '' enabled=True
-[2026-11-30 02:00:10]   [4] 'Crates' enabled=True
-[2026-11-30 02:00:10]   [5] 'Fragments' enabled=True
-[2026-11-30 02:00:10]   [6] 'Inventory' enabled=True
-[2026-11-30 02:00:10]   [7] 'Stats' enabled=True
-[2026-11-30 02:00:10]   [8] 'Board' enabled=True
-[2026-11-30 02:00:10]   [9] '' enabled=True
-[2026-11-30 02:00:10]   [10] 'Regular' enabled=True
-[2026-11-30 02:00:10]   [11] 'Lifetime' enabled=False
-[2026-11-30 02:00:10]   [12] 'Open Regular Crate' enabled=True
-[2026-11-30 02:00:10]   [13] 'Spend 25 frags' enabled=True
-[2026-11-30 02:00:11] Screenshot saved to error_screenshot.png
-[2026-11-30 02:00:11] Shutting down browser.
-[2026-11-30 02:00:11] Script execution completed.
-[2026-11-30 02:00:11] ========================================
-[2026-11-30 02:00:11] Script ended at: 2026-11-30 02:00:11
+[2026-11-30 11:48:56] Starting the crate claimer script...
+[2026-11-30 11:48:58] Injecting session cookie for authentication...
+[2026-11-30 11:48:58] Navigating to https://www.fentry.org/dashboard/lootboxes...
+[2026-11-30 11:48:58] Waiting for page to fully render (networkidle)...
+[2026-11-30 11:49:03] Current URL: https://www.fentry.org/dashboard/lootboxes
+[2026-11-30 11:49:03] Authentication confirmed. On the lootbox page.
+[2026-11-30 11:49:03] Looking for crate button: 'button:has-text("Open Regular Crate")'
+[2026-11-30 11:49:03] Button is ENABLED — clicking to claim crate...
+[2026-11-30 11:49:03] Crate claimed! Waiting for animation to complete...
+[2026-11-30 11:49:09] Done.
+[2026-11-30 11:49:09] Shutting down browser.
+[2026-11-30 11:49:09] Script execution completed.
+[2026-11-30 11:49:09] ========================================
+[2026-11-30 11:49:09] Script ended at: 2026-11-30 11:49:09
