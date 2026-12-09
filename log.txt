@@ -1,33 +1,33 @@
 === Crate Claimer Log ===
-Started: 2026-12-09 01:56:02
+Started: 2026-12-09 15:02:34
 ========================================
 
-[2026-12-09 01:56:02] Starting the crate claimer script...
-[2026-12-09 01:56:02] Injecting session cookie for authentication...
-[2026-12-09 01:56:02] Navigating to https://www.fentry.org/dashboard/lootboxes...
-[2026-12-09 01:56:02] Waiting for page to fully render (networkidle)...
-[2026-12-09 01:56:32] TIMEOUT: Could not find the crate button in time. The page layout may have changed.
-[2026-12-09 01:56:32] Detail: Page.wait_for_load_state: Timeout 30000ms exceeded.
+[2026-12-09 15:02:34] Starting the crate claimer script...
+[2026-12-09 15:02:38] Injecting session cookie for authentication...
+[2026-12-09 15:02:38] Navigating to https://www.fentry.org/dashboard/lootboxes...
+[2026-12-09 15:02:38] Waiting for page to fully render (networkidle)...
+[2026-12-09 15:03:08] TIMEOUT: Could not find the crate button in time. The page layout may have changed.
+[2026-12-09 15:03:08] Detail: Page.wait_for_load_state: Timeout 30000ms exceeded.
 =========================== logs ===========================
   "load" event fired
 ============================================================
-[2026-12-09 01:56:32] DEBUG — 14 buttons found on page:
-[2026-12-09 01:56:32]   [0] '' enabled=True
-[2026-12-09 01:56:32]   [1] 'brittojo7n' enabled=True
-[2026-12-09 01:56:32]   [2] '' enabled=True
-[2026-12-09 01:56:32]   [3] '' enabled=True
-[2026-12-09 01:56:32]   [4] 'Crates' enabled=True
-[2026-12-09 01:56:32]   [5] 'Fragments' enabled=True
-[2026-12-09 01:56:32]   [6] 'Inventory' enabled=True
-[2026-12-09 01:56:32]   [7] 'Stats' enabled=True
-[2026-12-09 01:56:32]   [8] 'Board' enabled=True
-[2026-12-09 01:56:32]   [9] '' enabled=True
-[2026-12-09 01:56:32]   [10] 'Regular' enabled=True
-[2026-12-09 01:56:32]   [11] 'Lifetime' enabled=False
-[2026-12-09 01:56:32]   [12] 'Open Regular Crate' enabled=True
-[2026-12-09 01:56:32]   [13] 'Spend 25 frags' enabled=True
-[2026-12-09 01:56:33] Screenshot saved to error_screenshot.png
-[2026-12-09 01:56:33] Shutting down browser.
-[2026-12-09 01:56:33] Script execution completed.
-[2026-12-09 01:56:33] ========================================
-[2026-12-09 01:56:33] Script ended at: 2026-12-09 01:56:33
+[2026-12-09 15:03:08] DEBUG — 14 buttons found on page:
+[2026-12-09 15:03:08]   [0] '' enabled=True
+[2026-12-09 15:03:08]   [1] 'brittojo7n' enabled=True
+[2026-12-09 15:03:08]   [2] '' enabled=True
+[2026-12-09 15:03:08]   [3] '' enabled=True
+[2026-12-09 15:03:08]   [4] 'Crates' enabled=True
+[2026-12-09 15:03:08]   [5] 'Fragments' enabled=True
+[2026-12-09 15:03:08]   [6] 'Inventory' enabled=True
+[2026-12-09 15:03:08]   [7] 'Stats' enabled=True
+[2026-12-09 15:03:08]   [8] 'Board' enabled=True
+[2026-12-09 15:03:08]   [9] '' enabled=True
+[2026-12-09 15:03:08]   [10] 'Regular' enabled=True
+[2026-12-09 15:03:08]   [11] 'Lifetime' enabled=False
+[2026-12-09 15:03:08]   [12] 'Open Regular Crate' enabled=True
+[2026-12-09 15:03:08]   [13] 'Spend 25 frags' enabled=True
+[2026-12-09 15:03:08] Screenshot saved to error_screenshot.png
+[2026-12-09 15:03:08] Shutting down browser.
+[2026-12-09 15:03:08] Script execution completed.
+[2026-12-09 15:03:08] ========================================
+[2026-12-09 15:03:08] Script ended at: 2026-12-09 15:03:08
