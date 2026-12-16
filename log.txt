@@ -1,33 +1,33 @@
 === Crate Claimer Log ===
-Started: 2026-12-15 14:07:10
+Started: 2026-12-16 07:00:53
 ========================================
 
-[2026-12-15 14:07:10] Starting the crate claimer script...
-[2026-12-15 14:07:10] Injecting session cookie for authentication...
-[2026-12-15 14:07:10] Navigating to https://www.fentry.org/dashboard/lootboxes...
-[2026-12-15 14:07:10] Waiting for page to fully render (networkidle)...
-[2026-12-15 14:07:14] Current URL: https://www.fentry.org/dashboard/lootboxes
-[2026-12-15 14:07:14] Authentication confirmed. On the lootbox page.
-[2026-12-15 14:07:14] Looking for crate button: 'button:has-text("Open Regular Crate")'
-[2026-12-15 14:07:24] TIMEOUT: Could not find the crate button in time. The page layout may have changed.
-[2026-12-15 14:07:24] Detail: Locator.wait_for: Timeout 10000ms exceeded.
+[2026-12-16 07:00:53] Starting the crate claimer script...
+[2026-12-16 07:00:53] Injecting session cookie for authentication...
+[2026-12-16 07:00:53] Navigating to https://www.fentry.org/dashboard/lootboxes...
+[2026-12-16 07:00:53] Waiting for page to fully render (networkidle)...
+[2026-12-16 07:00:57] Current URL: https://www.fentry.org/dashboard/lootboxes
+[2026-12-16 07:00:57] Authentication confirmed. On the lootbox page.
+[2026-12-16 07:00:57] Looking for crate button: 'button:has-text("Open Regular Crate")'
+[2026-12-16 07:01:07] TIMEOUT: Could not find the crate button in time. The page layout may have changed.
+[2026-12-16 07:01:07] Detail: Locator.wait_for: Timeout 10000ms exceeded.
 Call log:
   - waiting for locator("button:has-text(\"Open Regular Crate\")").first to be visible
 
-[2026-12-15 14:07:24] DEBUG — 11 buttons found on page:
-[2026-12-15 14:07:24]   [0] 'brittojo7n' enabled=True
-[2026-12-15 14:07:24]   [1] '' enabled=True
-[2026-12-15 14:07:24]   [2] '' enabled=True
-[2026-12-15 14:07:24]   [3] '' enabled=True
-[2026-12-15 14:07:24]   [4] 'Open' enabled=True
-[2026-12-15 14:07:24]   [5] 'Won keys' enabled=True
-[2026-12-15 14:07:24]   [6] 'Ranks' enabled=True
-[2026-12-15 14:07:24]   [7] 'Leaderboard' enabled=True
-[2026-12-15 14:07:24]   [8] 'Open it' enabled=True
-[2026-12-15 14:07:24]   [9] 'Extra crate for 25 fragments' enabled=True
-[2026-12-15 14:07:24]   [10] '' enabled=True
-[2026-12-15 14:07:24] Screenshot saved to error_screenshot.png
-[2026-12-15 14:07:24] Shutting down browser.
-[2026-12-15 14:07:24] Script execution completed.
-[2026-12-15 14:07:24] ========================================
-[2026-12-15 14:07:24] Script ended at: 2026-12-15 14:07:24
+[2026-12-16 07:01:07] DEBUG — 11 buttons found on page:
+[2026-12-16 07:01:07]   [0] 'brittojo7n' enabled=True
+[2026-12-16 07:01:07]   [1] '' enabled=True
+[2026-12-16 07:01:07]   [2] '' enabled=True
+[2026-12-16 07:01:07]   [3] '' enabled=True
+[2026-12-16 07:01:07]   [4] 'Open' enabled=True
+[2026-12-16 07:01:07]   [5] 'Won keys' enabled=True
+[2026-12-16 07:01:07]   [6] 'Ranks' enabled=True
+[2026-12-16 07:01:07]   [7] 'Leaderboard' enabled=True
+[2026-12-16 07:01:07]   [8] 'Open it' enabled=True
+[2026-12-16 07:01:07]   [9] 'Extra crate for 25 fragments' enabled=True
+[2026-12-16 07:01:07]   [10] '' enabled=True
+[2026-12-16 07:01:07] Screenshot saved to error_screenshot.png
+[2026-12-16 07:01:07] Shutting down browser.
+[2026-12-16 07:01:07] Script execution completed.
+[2026-12-16 07:01:07] ========================================
+[2026-12-16 07:01:07] Script ended at: 2026-12-16 07:01:07
